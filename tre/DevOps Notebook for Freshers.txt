@@ -1,0 +1,127 @@
+DevOps Notebook for Freshers
+
+Introduction
+
+DevOps is a set of practices that combines software development (Dev) and IT operations (Ops). It aims to shorten the systems development life cycle and provide continuous delivery with high software quality.
+
+Key Concepts
+
+1. DevOps Culture
+
+Collaboration between development and operations teams.
+
+Shared responsibility for software delivery.
+
+Focus on automation and continuous improvement.
+
+2. Continuous Integration (CI)
+
+Developers frequently merge code changes into a central repository.
+
+Automated builds and tests ensure code quality.
+
+3. Continuous Delivery (CD)
+
+Code changes are automatically prepared for release.
+
+Ensures software can be deployed at any time.
+
+4. Infrastructure as Code (IaC)
+
+Managing infrastructure through code rather than manual processes.
+
+Tools: Terraform, Ansible, Puppet, Chef.
+
+5. Monitoring and Logging
+
+Continuous monitoring of applications and infrastructure.
+
+Tools: Prometheus, Grafana, ELK Stack.
+
+6. Version Control Systems
+
+Git is the most widely used system.
+
+Helps track changes and collaborate effectively.
+
+Common Tools in DevOps
+
+Category
+
+Tools Examples
+
+Version Control
+
+Git, GitHub, GitLab, Bitbucket
+
+CI/CD
+
+Jenkins, GitHub Actions, CircleCI
+
+Containerization
+
+Docker, Podman
+
+Orchestration
+
+Kubernetes, OpenShift
+
+Configuration Management
+
+Ansible, Puppet, Chef
+
+Cloud Platforms
+
+AWS, Azure, GCP
+
+Monitoring
+
+Prometheus, Grafana, Nagios
+
+DevOps Lifecycle
+
+Plan – Define requirements and goals.
+
+Code – Develop applications using version control.
+
+Build – Compile and package code.
+
+Test – Automated testing for quality assurance.
+
+Release – Prepare for deployment.
+
+Deploy – Deliver applications to production.
+
+Operate – Manage and monitor applications.
+
+Monitor – Gather feedback and improve.
+
+Best Practices
+
+Automate everything (testing, deployment, monitoring).
+
+Use microservices architecture.
+
+Implement security at every stage (DevSecOps).
+
+Encourage collaboration and communication.
+
+Continuously learn and adapt.
+
+Career Tips for Freshers
+
+Learn Git and basic Linux commands.
+
+Practice with CI/CD pipelines using Jenkins or GitHub Actions.
+
+Understand containerization with Docker.
+
+Explore Kubernetes for orchestration.
+
+Gain hands-on experience with cloud platforms (AWS, Azure, GCP).
+
+Build small projects to showcase your skills.
+
+Conclusion
+
+DevOps is not just about tools—it’s about culture, collaboration, and continuous improvement. As a fresher, focus on building strong fundamentals, practicing with tools, and understanding the lifecycle. This will help you track towards a successful career in DevOps.
